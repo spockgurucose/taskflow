@@ -1,0 +1,9 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "A fast, local-first task management app with natural language input",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
